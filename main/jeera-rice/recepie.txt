@@ -1,2 +1,6 @@
 1.Wash and sock the rice.g
+<<<<<<< HEAD
 2.add water
+=======
+2.add water
+>>>>>>> feature/jeera-rice
